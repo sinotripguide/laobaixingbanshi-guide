@@ -2804,7 +2804,8 @@
 - [25.9元三利10A抗菌浴巾到底值不值？宿舍党实测，吸水速干还不掉毛](https://laobaixingbanshi.com/?p=6773)
 - [51.3元里兜小黑核混合猫砂到底好不好用？两只猫铲屎一个月，除臭结团实测](https://laobaixingbanshi.com/?p=6774)
 - [5块1的网红棉拖鞋到底能不能穿？16万人买过，上脚一周说说真实感受](https://laobaixingbanshi.com/?p=6775)
-## 本地生活·美团（226篇）
+## 本地生活·美团（227篇）
+- [6:00到9:30这三个半小时：肯德基2份帕尼尼17.9元，单份折下来8.95](https://laobaixingbanshi.com/wanle/kfc-zaocan-panini-2fen-179-1202.html)
 - [31.9元喝到星巴克大杯太妃榛果拿铁：冬季限定，海拉尔到店核销记](https://laobaixingbanshi.com/wanle/xingbake-taifei-zhengguo-natie-hailaer-1128.html)
 - [御包婆老包子外卖优惠力度最大的套餐是哪个？【一人食】自选2个包子+13.50元亲测最划算](https://laobaixingbanshi.com/wanle/%e5%be%a1%e5%8c%85%e5%a9%86%e8%80%81%e5%8c%85%e5%ad%90%e5%a4%96%e5%8d%96%e4%bc%98%e6%83%a0%e5%8a%9b%e5%ba%a6%e6%9c%80%e5%a4%a7%e7%9a%84%e5%a5%97%e9%a4%90%e6%98%af%e5%93%aa%e4%b8%aa%ef%bc%9f%e3%80%90.html)
 - [怎么领茶百道的优惠券？固体杨枝甘露（中杯）团购攻略，15.90元吃21.00元套餐](https://laobaixingbanshi.com/wanle/%e6%80%8e%e4%b9%88%e9%a2%86%e8%8c%b6%e7%99%be%e9%81%93%e7%9a%84%e4%bc%98%e6%83%a0%e5%88%b8%ef%bc%9f%e5%9b%ba%e4%bd%93%e6%9d%a8%e6%9e%9d%e7%94%98%e9%9c%b2%ef%bc%88%e4%b8%ad%e6%9d%af%ef%bc%89%e5%9b%a2.html)
@@ -3205,7 +3206,8 @@
 - [离职证明范本（解除劳动合同证明，含社保转移与竞业限制说明，可直接填空）Word下载](https://laobaixingbanshi.com/wenku/%e7%a6%bb%e8%81%8c%e8%af%81%e6%98%8e%e8%8c%83%e6%9c%ac%ef%bc%88%e8%a7%a3%e9%99%a4%e5%8a%b3%e5%8a%a8%e5%90%88%e5%90%8c%e8%af%81%e6%98%8e%ef%bc%8c%e5%90%ab%e7%a4%be%e4%bf%9d%e8%bd%ac%e7%a7%bb%e4%b8%8e.html)
 - [160元的亲子票包1大1小加海狮表演，比门市省一半，先问清孩子身高](https://laobaixingbanshi.com/wanle/taipingyang-haidi-shijie-qinzi-160.html)
 - [崇礼开板了，818元在太子城住两晚不含雪票，这单该不该抢](https://laobaixingbanshi.com/wanle/chongli-even-818-1125.html)
-## 知识文库（585篇）
+## 知识文库（586篇）
+- [12月31日前不点确认，明年1月工资先少一截：2027年个税扣除怎么改](https://laobaixingbanshi.com/wenku/2027-geshui-zhuanxiang-fujia-kouchu-queren-1202.html)
 - [交完取暖费能提公积金了：呼伦贝尔5类住房消费提取，海拉尔窗口问清的全流程](https://laobaixingbanshi.com/wenku/hulunbeier-gongjijin-zhufang-xiaofei-tiqu-1128.html)
 - [医保手工报销总被退回？九项材料＋申请书模板，缺一张就得再跑一趟](https://laobaixingbanshi.com/wenku/yibao-baoxiao-1116.html)
 - [营业执照年报6月30日关闸：六个栏目五个坑，附情况说明模板](https://laobaixingbanshi.com/wenku/gtshang-nianbao-1116.html)
@@ -4342,7 +4344,8 @@
 - [房屋租赁合同范本（个人租房通用，含押金、租金、维修、退租与防坑条款）Word下载](https://laobaixingbanshi.com/falv/%e6%88%bf%e5%b1%8b%e7%a7%9f%e8%b5%81%e5%90%88%e5%90%8c%e8%8c%83%e6%9c%ac%ef%bc%88%e4%b8%aa%e4%ba%ba%e7%a7%9f%e6%88%bf%e9%80%9a%e7%94%a8%ef%bc%8c%e5%90%ab%e6%8a%bc%e9%87%91%e3%80%81%e7%a7%9f%e9%87%91.html)
 - [个人借款合同范本（民间借贷标准版，含利息、还款、逾期违约金与担保条款）Word下载](https://laobaixingbanshi.com/falv/%e4%b8%aa%e4%ba%ba%e5%80%9f%e6%ac%be%e5%90%88%e5%90%8c%e8%8c%83%e6%9c%ac%ef%bc%88%e6%b0%91%e9%97%b4%e5%80%9f%e8%b4%b7%e6%a0%87%e5%87%86%e7%89%88%ef%bc%8c%e5%90%ab%e5%88%a9%e6%81%af%e3%80%81%e8%bf%98.html)
 - [供暖两个月了还能报停吗？海拉尔这道门在 8 月底就关了](https://laobaixingbanshi.com/wenku/gongre-tingre-cailiao-1121.html)
-## 法律合同（181篇）
+## 法律合同（182篇）
+- [帮人看了一份装修合同：六处空白，每一处都能多要钱](https://laobaixingbanshi.com/falv/zhuangxiu-hetong-liutiao-bikeng-1202.html)
 - [房东一句话就能让你搬走：二房东转租，签约前必须先拿到这张纸](https://laobaixingbanshi.com/falv/erfangdong-zhuanzu-fangdong-yiju-hua-1129.html)
 - [雇人帮忙要不要签合同？劳务合同模板里最容易漏掉的是第三条](https://laobaixingbanshi.com/falv/laowu-hetong-1116.html)
 - [租房押金老被扣？合同里把维修时限和退押条件写死，退租就不用吵](https://laobaixingbanshi.com/falv/fangwu-zulin-1116.html)
