@@ -10,7 +10,8 @@
 
 
 
-## 招考就业（784篇）
+## 招考就业（785篇）
+- [40个岗、清一色护理方向：内蒙古精神卫生中心明天9点开报，报名费一分不收](https://laobaixingbanshi.com/zhaokao/jingshen-weisheng-zhongxin-40ren-1206.html)
 - [天津2027首批事业单位：12月7日16点关闸，改报窗口只开7小时](https://laobaixingbanshi.com/zhaokao/tianjin-shiye-2027-p1-1204.html)
 - [673个名额只剩3天：重庆区县事业单位12月4日9点关闸，135个岗位还没人报](https://laobaixingbanshi.com/zhaokao/chongqing-quxian-shiyedanwei-673ren-1201.html)
 - [15个岗位、包住：贵州城市职业学院中专部招人，面试为什么排在1月4日](https://laobaixingbanshi.com/zhaokao/guizhou-chengshi-zhiye-xueyuan-15ren-1130.html)
@@ -4349,7 +4350,8 @@
 - [房屋租赁合同范本（个人租房通用，含押金、租金、维修、退租与防坑条款）Word下载](https://laobaixingbanshi.com/falv/%e6%88%bf%e5%b1%8b%e7%a7%9f%e8%b5%81%e5%90%88%e5%90%8c%e8%8c%83%e6%9c%ac%ef%bc%88%e4%b8%aa%e4%ba%ba%e7%a7%9f%e6%88%bf%e9%80%9a%e7%94%a8%ef%bc%8c%e5%90%ab%e6%8a%bc%e9%87%91%e3%80%81%e7%a7%9f%e9%87%91.html)
 - [个人借款合同范本（民间借贷标准版，含利息、还款、逾期违约金与担保条款）Word下载](https://laobaixingbanshi.com/falv/%e4%b8%aa%e4%ba%ba%e5%80%9f%e6%ac%be%e5%90%88%e5%90%8c%e8%8c%83%e6%9c%ac%ef%bc%88%e6%b0%91%e9%97%b4%e5%80%9f%e8%b4%b7%e6%a0%87%e5%87%86%e7%89%88%ef%bc%8c%e5%90%ab%e5%88%a9%e6%81%af%e3%80%81%e8%bf%98.html)
 - [供暖两个月了还能报停吗？海拉尔这道门在 8 月底就关了](https://laobaixingbanshi.com/wenku/gongre-tingre-cailiao-1121.html)
-## 法律合同（182篇）
+## 法律合同（183篇）
+- [草场转包出去，补贴还归你吗？合同里这三处不写，钱可能停发](https://laobaixingbanshi.com/falv/caochang-liuzhuan-hetong-1206.html)
 - [帮人看了一份装修合同：六处空白，每一处都能多要钱](https://laobaixingbanshi.com/falv/zhuangxiu-hetong-liutiao-bikeng-1202.html)
 - [房东一句话就能让你搬走：二房东转租，签约前必须先拿到这张纸](https://laobaixingbanshi.com/falv/erfangdong-zhuanzu-fangdong-yiju-hua-1129.html)
 - [雇人帮忙要不要签合同？劳务合同模板里最容易漏掉的是第三条](https://laobaixingbanshi.com/falv/laowu-hetong-1116.html)
@@ -4686,7 +4688,8 @@
 - [教师资格证《综合素质（中学）》100题（含答案与解析，2027备考刷题）Word下载](https://laobaixingbanshi.com/kaozheng/%e6%95%99%e5%b8%88%e8%b5%84%e6%a0%bc%e8%af%81%e3%80%8a%e7%bb%bc%e5%90%88%e7%b4%a0%e8%b4%a8%ef%bc%88%e4%b8%ad%e5%ad%a6%ef%bc%89%e3%80%8b100%e9%a2%98%ef%bc%88%e5%90%ab%e7%ad%94%e6%a1%88%e4%b8%8e.html)
 - [导游资格证《导游业务》100题（含答案与解析，2027备考刷题）Word下载](https://laobaixingbanshi.com/kaozheng/%e5%af%bc%e6%b8%b8%e8%b5%84%e6%a0%bc%e8%af%81%e3%80%8a%e5%af%bc%e6%b8%b8%e4%b8%9a%e5%8a%a1%e3%80%8b100%e9%a2%98%ef%bc%88%e5%90%ab%e7%ad%94%e6%a1%88%e4%b8%8e%e8%a7%a3%e6%9e%90%ef%bc%8c2027%e5%a4%87.html)
 - [工地停工工资没结，先打 0470-8117196：海拉尔欠薪维权四步，顺序反了容易白跑](https://laobaixingbanshi.com/falv/gongdi-qianxin-1122.html)
-## 职业考证（200篇）
+## 职业考证（201篇）
+- [证过期180天直接注销：从业资格证6年一换，呼伦贝尔早就能网上办，不少司机还在跑窗口](https://laobaixingbanshi.com/kaozheng/congye-zigezheng-huanzheng-1206.html)
 - [叉车证四年一换：到期前3个月不递复审，考过的证直接作废](https://laobaixingbanshi.com/kaozheng/chache-n1-zheng-4nian-fushen-1203.html)
 - [证书集中领取就两天，错过了怎么拿？内蒙古这批测绘师、设备监理师的补领路子](https://laobaixingbanshi.com/kaozheng/neimenggu-cehuishi-shebei-jianlishi-zhengshu-lingqu-1129.html)
 - [高处作业证到期没复审等于白考：6年有效期里，第3年这道手续别拖](https://laobaixingbanshi.com/kaozheng/gaochu-fushen-1126.html)
