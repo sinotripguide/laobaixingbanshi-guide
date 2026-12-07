@@ -10,7 +10,8 @@
 
 
 
-## 招考就业（786篇）
+## 招考就业（787篇）
+- [112个编制岗，免笔试的只有32个：惠州惠城这次教师招聘，两条通道别报错](https://laobaixingbanshi.com/zhaokao/huicheng-jiaoshi-112-1208.html)
 - [38岁还能考教师编？南京这次331个岗位，把学历和年龄都写死了](https://laobaixingbanshi.com/zhaokao/nanjing-jiaoshi-331-1207.html)
 - [40个岗、清一色护理方向：内蒙古精神卫生中心明天9点开报，报名费一分不收](https://laobaixingbanshi.com/zhaokao/jingshen-weisheng-zhongxin-40ren-1206.html)
 - [天津2027首批事业单位：12月7日16点关闸，改报窗口只开7小时](https://laobaixingbanshi.com/zhaokao/tianjin-shiye-2027-p1-1204.html)
@@ -1239,7 +1240,8 @@
 - [在三亚瑞吉躺了三天没出门：推门就是泳池，娃玩到不肯回房间](https://laobaixingbanshi.com/wanle/%e5%9c%a8%e4%b8%89%e4%ba%9a%e7%91%9e%e5%90%89%e8%ba%ba%e4%ba%86%e4%b8%89%e5%a4%a9%e6%b2%a1%e5%87%ba%e9%97%a8%ef%bc%9a%e6%8e%a8%e9%97%a8%e5%b0%b1%e6%98%af%e6%b3%b3%e6%b1%a0%ef%bc%8c%e5%a8%83%e7%8e%a9.html)
 - [一年飞二十趟的人说句实话：同一张机票多比一家，能省出一顿火锅](https://laobaixingbanshi.com/wanle/%e4%b8%80%e5%b9%b4%e9%a3%9e%e4%ba%8c%e5%8d%81%e8%b6%9f%e7%9a%84%e4%ba%ba%e8%af%b4%e5%8f%a5%e5%ae%9e%e8%af%9d%ef%bc%9a%e5%90%8c%e4%b8%80%e5%bc%a0%e6%9c%ba%e7%a5%a8%e5%a4%9a%e6%af%94%e4%b8%80%e5%ae%b6.html)
 - [呼伦贝尔256个岗位报名到12月18日：本科38岁也能报，三类人白报](https://laobaixingbanshi.com/zhaokao/zhihui-hlbe-256-1123.html)
-## 旅游酒店（645篇）
+## 旅游酒店（646篇）
+- [368元住古尔沟温泉山庄，含2人早餐和2张温泉票：三个人去，这笔账我算了三遍](https://laobaixingbanshi.com/wanle/glg-wenquan-shanzhuang-1208.html)
 - [160元的票，70元那截省不得：冬天去海螺沟，14点后走到门口就白跑](https://laobaixingbanshi.com/wanle/hailuogou-menpiao-guangguanche-1207.html)
 - [12月别人往北看雪，我往南晒太阳：攀枝花一日900元一台车](https://laobaixingbanshi.com/wanle/panzhihua-nuandong-baoche-1204.html)
 - [1350元的满洲里套娃酒店套餐，把两张门票按淡季价扣掉还剩多少房费](https://laobaixingbanshi.com/wanle/manzhouli-taowa-jiudian-b-1350-yuan-1201.html)
@@ -2394,7 +2396,8 @@
 - [木纤维不沾油洗碗布实测：温水一冲油就掉，不用洗洁精也能洗净，一块用多久？](https://laobaixingbanshi.com/wanle/%e6%9c%a8%e7%ba%a4%e7%bb%b4%e4%b8%8d%e6%b2%be%e6%b2%b9%e6%b4%97%e7%a2%97%e5%b8%83%e5%ae%9e%e6%b5%8b%ef%bc%9a%e6%b8%a9%e6%b0%b4%e4%b8%80%e5%86%b2%e6%b2%b9%e5%b0%b1%e6%8e%89%ef%bc%8c%e4%b8%8d%e7%94%a8.html)
 - [180元的雪乡2日游，车住门票都含了，另外三笔钱得自己掏](https://laobaixingbanshi.comhttps://laobaixingbanshi.com/wanle/xuexiang-2ri-180-yuan-han-yu-buhan.html)
 - [达古冰川296元的套票只省14元，11月26日索道还要停一天](https://laobaixingbanshi.com/wanle/dagu-glacier-296-1124.html)
-## 购物优惠（234篇）
+## 购物优惠（235篇）
+- [105.9元的苏泊尔6.5L电火锅，一家五口涮一顿够不够：先把这4个尺寸量了](https://laobaixingbanshi.com/wanle/supor-dianhuoguo-6-5l-1208.html)
 - [零下三十度的夜里，我把电热毯换成了水暖毯：46.9元这床值不值](https://laobaixingbanshi.com/wanle/shuinuan-tan-hailar-1205.html)
 - [13.2元一把的除雪铲顶得住零下二十几度吗？我把它三张细节图看完了](https://laobaixingbanshi.com/wanle/leiben-chuxuechan-13-yuan-1201.html)
 - [海拉尔零下20℃晾不干衣服，我把艾美特 HG12-K5 衣柜烘干机搬回家](https://laobaixingbanshi.com/wanle/hailaer-hongganji-airmate-hg12k5-1128.html)
