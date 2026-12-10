@@ -10,7 +10,8 @@
 
 
 
-## 招考就业（787篇）
+## 招考就业（788篇）
+- [148个事业编、面试却设在呼和浩特：乌海首批人才引进12月18日18点关网](https://laobaixingbanshi.com/zhaokao/wuhai-148-rencai-yinjin-1211.html)
 - [112个编制岗，免笔试的只有32个：惠州惠城这次教师招聘，两条通道别报错](https://laobaixingbanshi.com/zhaokao/huicheng-jiaoshi-112-1208.html)
 - [38岁还能考教师编？南京这次331个岗位，把学历和年龄都写死了](https://laobaixingbanshi.com/zhaokao/nanjing-jiaoshi-331-1207.html)
 - [40个岗、清一色护理方向：内蒙古精神卫生中心明天9点开报，报名费一分不收](https://laobaixingbanshi.com/zhaokao/jingshen-weisheng-zhongxin-40ren-1206.html)
@@ -1240,7 +1241,8 @@
 - [在三亚瑞吉躺了三天没出门：推门就是泳池，娃玩到不肯回房间](https://laobaixingbanshi.com/wanle/%e5%9c%a8%e4%b8%89%e4%ba%9a%e7%91%9e%e5%90%89%e8%ba%ba%e4%ba%86%e4%b8%89%e5%a4%a9%e6%b2%a1%e5%87%ba%e9%97%a8%ef%bc%9a%e6%8e%a8%e9%97%a8%e5%b0%b1%e6%98%af%e6%b3%b3%e6%b1%a0%ef%bc%8c%e5%a8%83%e7%8e%a9.html)
 - [一年飞二十趟的人说句实话：同一张机票多比一家，能省出一顿火锅](https://laobaixingbanshi.com/wanle/%e4%b8%80%e5%b9%b4%e9%a3%9e%e4%ba%8c%e5%8d%81%e8%b6%9f%e7%9a%84%e4%ba%ba%e8%af%b4%e5%8f%a5%e5%ae%9e%e8%af%9d%ef%bc%9a%e5%90%8c%e4%b8%80%e5%bc%a0%e6%9c%ba%e7%a5%a8%e5%a4%9a%e6%af%94%e4%b8%80%e5%ae%b6.html)
 - [呼伦贝尔256个岗位报名到12月18日：本科38岁也能报，三类人白报](https://laobaixingbanshi.com/zhaokao/zhihui-hlbe-256-1123.html)
-## 旅游酒店（646篇）
+## 旅游酒店（647篇）
+- [860元的元阳2日小团，门票到底含不含：我把四笔账摊开算了](https://laobaixingbanshi.com/wanle/yuanyang-titian-2ri-860-1211.html)
 - [368元住古尔沟温泉山庄，含2人早餐和2张温泉票：三个人去，这笔账我算了三遍](https://laobaixingbanshi.com/wanle/glg-wenquan-shanzhuang-1208.html)
 - [160元的票，70元那截省不得：冬天去海螺沟，14点后走到门口就白跑](https://laobaixingbanshi.com/wanle/hailuogou-menpiao-guangguanche-1207.html)
 - [12月别人往北看雪，我往南晒太阳：攀枝花一日900元一台车](https://laobaixingbanshi.com/wanle/panzhihua-nuandong-baoche-1204.html)
@@ -5532,7 +5534,8 @@
 - [失业保险金怎么领？2026最新条件和流程：被公司辞退能领多少，主动辞职能不能领，一次说清楚](https://laobaixingbanshi.com/shebao/%e5%a4%b1%e4%b8%9a%e4%bf%9d%e9%99%a9%e9%87%91%e6%80%8e%e4%b9%88%e9%a2%86%ef%bc%9f2026%e6%9c%80%e6%96%b0%e6%9d%a1%e4%bb%b6%e5%92%8c%e6%b5%81%e7%a8%8b%ef%bc%9a%e8%a2%ab%e5%85%ac%e5%8f%b8%e8%be%9e.html)
 - [医保个人账户家庭共济怎么绑定？2026最新流程：配偶父母子女共用，买药门诊一次讲清](https://laobaixingbanshi.com/shebao/%e5%8c%bb%e4%bf%9d%e4%b8%aa%e4%ba%ba%e8%b4%a6%e6%88%b7%e5%ae%b6%e5%ba%ad%e5%85%b1%e6%b5%8e%e6%80%8e%e4%b9%88%e7%bb%91%e5%ae%9a%ef%bc%9f2026%e6%9c%80%e6%96%b0%e6%b5%81%e7%a8%8b%ef%bc%9a%e9%85%8d.html)
 - [顾客说付过了，音箱没响：先别发货，按这三步查单再谈退款](https://laobaixingbanshi.com/shoukuan/chadan-sanbu-1119.html)
-## 社保医保（132篇）
+## 社保医保（133篇）
+- [产检、住院、门诊手术三项不设起线：呼伦贝尔生育险新政，灵活就业一年多交303.48元](https://laobaixingbanshi.com/shebao/hlbe-shengyu-baoxian-2026-1211.html)
 - [把医保余额给爸妈用，我在民生大厦问了一上午：能绑，但他们刷的不是我的报销比例](https://laobaixingbanshi.com/shebao/yibao-zhanghu-jiating-gongji-1207.html)
 - [养老金停发的那个月，家属还能领两笔钱：丧葬补助金和抚恤金怎么算](https://laobaixingbanshi.com/shebao/yishu-daiyu-sangzang-fuxu-1204.html)
 - [12月31日关闸：2027年居民医保400元，海拉尔这三类人只交200元或0元](https://laobaixingbanshi.com/shebao/hulunbeier-2027-jumin-yibao-400-yuan-1130.html)
