@@ -5535,7 +5535,7 @@
 - [医保个人账户家庭共济怎么绑定？2026最新流程：配偶父母子女共用，买药门诊一次讲清](https://laobaixingbanshi.com/shebao/%e5%8c%bb%e4%bf%9d%e4%b8%aa%e4%ba%ba%e8%b4%a6%e6%88%b7%e5%ae%b6%e5%ba%ad%e5%85%b1%e6%b5%8e%e6%80%8e%e4%b9%88%e7%bb%91%e5%ae%9a%ef%bc%9f2026%e6%9c%80%e6%96%b0%e6%b5%81%e7%a8%8b%ef%bc%9a%e9%85%8d.html)
 - [顾客说付过了，音箱没响：先别发货，按这三步查单再谈退款](https://laobaixingbanshi.com/shoukuan/chadan-sanbu-1119.html)
 ## 社保医保（133篇）
-- [产检、住院、门诊手术三项不设起线：呼伦贝尔生育险新政，灵活就业一年多交303.48元](https://laobaixingbanshi.com/shebao/hlbe-shengyu-baoxian-2026-1211.html)
+- [产检、住院、门诊手术三项不设起付线：呼伦贝尔生育险新政，灵活就业一年多交303.48元](https://laobaixingbanshi.com/shebao/hlbe-shengyu-baoxian-2026-1211.html)
 - [把医保余额给爸妈用，我在民生大厦问了一上午：能绑，但他们刷的不是我的报销比例](https://laobaixingbanshi.com/shebao/yibao-zhanghu-jiating-gongji-1207.html)
 - [养老金停发的那个月，家属还能领两笔钱：丧葬补助金和抚恤金怎么算](https://laobaixingbanshi.com/shebao/yishu-daiyu-sangzang-fuxu-1204.html)
 - [12月31日关闸：2027年居民医保400元，海拉尔这三类人只交200元或0元](https://laobaixingbanshi.com/shebao/hulunbeier-2027-jumin-yibao-400-yuan-1130.html)
