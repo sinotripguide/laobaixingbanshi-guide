@@ -10,7 +10,8 @@
 
 
 
-## 招考就业（788篇）
+## 招考就业（789篇）
+- [20个岗里4个不看本科：鄂温克城投12月13日17点关网，简历从高中起不能断](https://laobaixingbanshi.com/zhaokao/ewk-chengtou-20-1213.html)
 - [148个事业编、面试却设在呼和浩特：乌海首批人才引进12月18日18点关网](https://laobaixingbanshi.com/zhaokao/wuhai-148-rencai-yinjin-1211.html)
 - [112个编制岗，免笔试的只有32个：惠州惠城这次教师招聘，两条通道别报错](https://laobaixingbanshi.com/zhaokao/huicheng-jiaoshi-112-1208.html)
 - [38岁还能考教师编？南京这次331个岗位，把学历和年龄都写死了](https://laobaixingbanshi.com/zhaokao/nanjing-jiaoshi-331-1207.html)
@@ -4701,7 +4702,8 @@
 - [教师资格证《综合素质（中学）》100题（含答案与解析，2027备考刷题）Word下载](https://laobaixingbanshi.com/kaozheng/%e6%95%99%e5%b8%88%e8%b5%84%e6%a0%bc%e8%af%81%e3%80%8a%e7%bb%bc%e5%90%88%e7%b4%a0%e8%b4%a8%ef%bc%88%e4%b8%ad%e5%ad%a6%ef%bc%89%e3%80%8b100%e9%a2%98%ef%bc%88%e5%90%ab%e7%ad%94%e6%a1%88%e4%b8%8e.html)
 - [导游资格证《导游业务》100题（含答案与解析，2027备考刷题）Word下载](https://laobaixingbanshi.com/kaozheng/%e5%af%bc%e6%b8%b8%e8%b5%84%e6%a0%bc%e8%af%81%e3%80%8a%e5%af%bc%e6%b8%b8%e4%b8%9a%e5%8a%a1%e3%80%8b100%e9%a2%98%ef%bc%88%e5%90%ab%e7%ad%94%e6%a1%88%e4%b8%8e%e8%a7%a3%e6%9e%90%ef%bc%8c2027%e5%a4%87.html)
 - [工地停工工资没结，先打 0470-8117196：海拉尔欠薪维权四步，顺序反了容易白跑](https://laobaixingbanshi.com/falv/gongdi-qianxin-1122.html)
-## 职业考证（202篇）
+## 职业考证（203篇）
+- [护士报名开到22日，海拉尔现场确认只给2天：4样材料少一样白跑](https://laobaixingbanshi.com/kaozheng/hushi-hailar-659-1213.html)
 - [电工证不用三年一审了：2026年6月起改成6年换证，卡人的是到期前那6个月](https://laobaixingbanshi.com/kaozheng/tezhong-zuoye-huanzheng-1210.html)
 - [证过期180天直接注销：从业资格证6年一换，呼伦贝尔早就能网上办，不少司机还在跑窗口](https://laobaixingbanshi.com/kaozheng/congye-zigezheng-huanzheng-1206.html)
 - [叉车证四年一换：到期前3个月不递复审，考过的证直接作废](https://laobaixingbanshi.com/kaozheng/chache-n1-zheng-4nian-fushen-1203.html)
