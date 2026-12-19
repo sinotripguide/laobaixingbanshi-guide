@@ -10,7 +10,7 @@
 
 
 
-## 招考就业（792篇）
+## 招考就业（793篇）
 - [只招1名总会计师：呼伦贝尔经开区城投12月18日开报，5年经验要合同和社保对得上](https://laobaixingbanshi.com/zhaokao/zhaokao-jingkai-zongkuaijishi-1218.html)
 - [额尔古纳1个公益岗，月补2430元：真正卡人的不是面试，是社区那张认定表](https://laobaixingbanshi.com/zhaokao/eerguna-gongyi-1-2430-1215.html)
 - [22个消防岗里有10个开车的：鄂伦春12月14日现场报名，体测占100分](https://laobaixingbanshi.com/zhaokao/elunchun-xiaofang-22-1214.html)
@@ -1245,6 +1245,7 @@
 - [在三亚瑞吉躺了三天没出门：推门就是泳池，娃玩到不肯回房间](https://laobaixingbanshi.com/wanle/%e5%9c%a8%e4%b8%89%e4%ba%9a%e7%91%9e%e5%90%89%e8%ba%ba%e4%ba%86%e4%b8%89%e5%a4%a9%e6%b2%a1%e5%87%ba%e9%97%a8%ef%bc%9a%e6%8e%a8%e9%97%a8%e5%b0%b1%e6%98%af%e6%b3%b3%e6%b1%a0%ef%bc%8c%e5%a8%83%e7%8e%a9.html)
 - [一年飞二十趟的人说句实话：同一张机票多比一家，能省出一顿火锅](https://laobaixingbanshi.com/wanle/%e4%b8%80%e5%b9%b4%e9%a3%9e%e4%ba%8c%e5%8d%81%e8%b6%9f%e7%9a%84%e4%ba%ba%e8%af%b4%e5%8f%a5%e5%ae%9e%e8%af%9d%ef%bc%9a%e5%90%8c%e4%b8%80%e5%bc%a0%e6%9c%ba%e7%a5%a8%e5%a4%9a%e6%af%94%e4%b8%80%e5%ae%b6.html)
 - [呼伦贝尔256个岗位报名到12月18日：本科38岁也能报，三类人白报](https://laobaixingbanshi.com/zhaokao/zhihui-hlbe-256-1123.html)
+- [110个国企岗，12月24日24点关网：海拉尔人报内蒙古交通集团前先算三笔账](https://laobaixingbanshi.com/zhaokao/nmgjt-110-jobs-1220.html)
 ## 旅游酒店（650篇）
 - [海拉尔东山滑雪场3小时223元：市区边上的雪道，2小时和全天票怎么选](https://laobaixingbanshi.com/wanle/lvyou-dongshan-ski-1218.html)
 - [1622元走呼伦贝尔北线3天：9人团含2晚住宿，但室韦这段已经不去了](https://laobaixingbanshi.com/wanle/hulunbeier-3d2n-1622-1215.html)
@@ -4372,7 +4373,7 @@
 - [房屋租赁合同范本（个人租房通用，含押金、租金、维修、退租与防坑条款）Word下载](https://laobaixingbanshi.com/falv/%e6%88%bf%e5%b1%8b%e7%a7%9f%e8%b5%81%e5%90%88%e5%90%8c%e8%8c%83%e6%9c%ac%ef%bc%88%e4%b8%aa%e4%ba%ba%e7%a7%9f%e6%88%bf%e9%80%9a%e7%94%a8%ef%bc%8c%e5%90%ab%e6%8a%bc%e9%87%91%e3%80%81%e7%a7%9f%e9%87%91.html)
 - [个人借款合同范本（民间借贷标准版，含利息、还款、逾期违约金与担保条款）Word下载](https://laobaixingbanshi.com/falv/%e4%b8%aa%e4%ba%ba%e5%80%9f%e6%ac%be%e5%90%88%e5%90%8c%e8%8c%83%e6%9c%ac%ef%bc%88%e6%b0%91%e9%97%b4%e5%80%9f%e8%b4%b7%e6%a0%87%e5%87%86%e7%89%88%ef%bc%8c%e5%90%ab%e5%88%a9%e6%81%af%e3%80%81%e8%bf%98.html)
 - [供暖两个月了还能报停吗？海拉尔这道门在 8 月底就关了](https://laobaixingbanshi.com/wenku/gongre-tingre-cailiao-1121.html)
-## 法律合同（185篇）
+## 法律合同（186篇）
 - [海拉尔租房：合同不写清热费，60平米一冬1551.6元这笔钱谁掏最容易扯皮](https://laobaixingbanshi.com/falv/hailar-zufang-refei-1551-1212.html)
 - [转让费付完才被告知执照变更不了：店铺转让合同缺这5条，钱和店都可能落空](https://laobaixingbanshi.com/falv/dianpu-zhuanrang-1209.html)
 - [草场转包出去，补贴还归你吗？合同里这三处不写，钱可能停发](https://laobaixingbanshi.com/falv/caochang-liuzhuan-hetong-1206.html)
@@ -4712,7 +4713,8 @@
 - [教师资格证《综合素质（中学）》100题（含答案与解析，2027备考刷题）Word下载](https://laobaixingbanshi.com/kaozheng/%e6%95%99%e5%b8%88%e8%b5%84%e6%a0%bc%e8%af%81%e3%80%8a%e7%bb%bc%e5%90%88%e7%b4%a0%e8%b4%a8%ef%bc%88%e4%b8%ad%e5%ad%a6%ef%bc%89%e3%80%8b100%e9%a2%98%ef%bc%88%e5%90%ab%e7%ad%94%e6%a1%88%e4%b8%8e.html)
 - [导游资格证《导游业务》100题（含答案与解析，2027备考刷题）Word下载](https://laobaixingbanshi.com/kaozheng/%e5%af%bc%e6%b8%b8%e8%b5%84%e6%a0%bc%e8%af%81%e3%80%8a%e5%af%bc%e6%b8%b8%e4%b8%9a%e5%8a%a1%e3%80%8b100%e9%a2%98%ef%bc%88%e5%90%ab%e7%ad%94%e6%a1%88%e4%b8%8e%e8%a7%a3%e6%9e%90%ef%bc%8c2027%e5%a4%87.html)
 - [工地停工工资没结，先打 0470-8117196：海拉尔欠薪维权四步，顺序反了容易白跑](https://laobaixingbanshi.com/falv/gongdi-qianxin-1122.html)
-## 职业考证（204篇）
+- [滑雪票背面写“摔伤自负”，真摔了能算数吗？海拉尔雪季维权先做4步](https://laobaixingbanshi.com/falv/ski-injury-liability-hailar-1220.html)
+## 职业考证（205篇）
 - [陪老周去东山党政大楼递材料：中级证1500元，卡住他的是那张“证岗相适”承诺书](https://laobaixingbanshi.com/kaozheng/kaozheng-butie-hailar-1217.html)
 - [护士报名开到22日，海拉尔现场确认只给2天：4样材料少一样白跑](https://laobaixingbanshi.com/kaozheng/hushi-hailar-659-1213.html)
 - [电工证不用三年一审了：2026年6月起改成6年换证，卡人的是到期前那6个月](https://laobaixingbanshi.com/kaozheng/tezhong-zuoye-huanzheng-1210.html)
@@ -5092,6 +5094,7 @@
 - [2026年小学教师资格证《教育教学知识与能力》100题（含答案解析）Word下载](https://laobaixingbanshi.com/kaozheng/2026%e5%b9%b4%e5%b0%8f%e5%ad%a6%e6%95%99%e5%b8%88%e8%b5%84%e6%a0%bc%e8%af%81%e3%80%8a%e6%95%99%e8%82%b2%e6%95%99%e5%ad%a6%e7%9f%a5%e8%af%86%e4%b8%8e%e8%83%bd%e5%8a%9b%e3%80%8b100%e9%a2%98%ef%bc%88.html)
 - [个体工商户营业执照注销怎么办理？2026最新流程：先清税再销照，简易注销和普通注销区别说清楚](https://laobaixingbanshi.com/chuangye/%e4%b8%aa%e4%bd%93%e5%b7%a5%e5%95%86%e6%88%b7%e8%90%a5%e4%b8%9a%e6%89%a7%e7%85%a7%e6%b3%a8%e9%94%80%e6%80%8e%e4%b9%88%e5%8a%9e%e7%90%86%ef%bc%9f2026%e6%9c%80%e6%96%b0%e6%b5%81%e7%a8%8b%ef%bc%9a.html)
 - [小规模纳税人增值税怎么申报？2026最新流程：季报、零申报、免税额度一次说清楚](https://laobaixingbanshi.com/chuangye/%e5%b0%8f%e8%a7%84%e6%a8%a1%e7%ba%b3%e7%a8%8e%e4%ba%ba%e5%a2%9e%e5%80%bc%e7%a8%8e%e6%80%8e%e4%b9%88%e7%94%b3%e6%8a%a5%ef%bc%9f2026%e6%9c%80%e6%96%b0%e6%b5%81%e7%a8%8b%ef%bc%9a%e5%ad%a3%e6%8a%a5.html)
+- [2027卫生资格考试报名已关：缴费时间通知里有两个版本，海拉尔考生先按2月4日盯](https://laobaixingbanshi.com/kaozheng/health-exam-2027-hailar-1220.html)
 ## 创业办事（154篇）
 - [30万、3年、贴息50%：海拉尔创业担保贷款，最先卡住的常是配偶那笔消费贷](https://laobaixingbanshi.com/chuangye/chuangye-danbao-daikuan-1217.html)
 - [注册资本写了100万，2027年6月30日前得说清楚：这笔钱不是写在纸上就算](https://laobaixingbanshi.com/chuangye/zhuce-ziben-5nian-1210.html)
