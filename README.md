@@ -10,7 +10,8 @@
 
 
 
-## 招考就业（793篇）
+## 招考就业（794篇）
+- [鄂温克国牧只招1名畜牧兽医：12月22日17点截止，本科+执业兽医证+1年经验](https://laobaixingbanshi.com/zhaokao/ewenke-guomu-veterinarian-1221.html)
 - [只招1名总会计师：呼伦贝尔经开区城投12月18日开报，5年经验要合同和社保对得上](https://laobaixingbanshi.com/zhaokao/zhaokao-jingkai-zongkuaijishi-1218.html)
 - [额尔古纳1个公益岗，月补2430元：真正卡人的不是面试，是社区那张认定表](https://laobaixingbanshi.com/zhaokao/eerguna-gongyi-1-2430-1215.html)
 - [22个消防岗里有10个开车的：鄂伦春12月14日现场报名，体测占100分](https://laobaixingbanshi.com/zhaokao/elunchun-xiaofang-22-1214.html)
@@ -1246,7 +1247,8 @@
 - [一年飞二十趟的人说句实话：同一张机票多比一家，能省出一顿火锅](https://laobaixingbanshi.com/wanle/%e4%b8%80%e5%b9%b4%e9%a3%9e%e4%ba%8c%e5%8d%81%e8%b6%9f%e7%9a%84%e4%ba%ba%e8%af%b4%e5%8f%a5%e5%ae%9e%e8%af%9d%ef%bc%9a%e5%90%8c%e4%b8%80%e5%bc%a0%e6%9c%ba%e7%a5%a8%e5%a4%9a%e6%af%94%e4%b8%80%e5%ae%b6.html)
 - [呼伦贝尔256个岗位报名到12月18日：本科38岁也能报，三类人白报](https://laobaixingbanshi.com/zhaokao/zhihui-hlbe-256-1123.html)
 - [110个国企岗，12月24日24点关网：海拉尔人报内蒙古交通集团前先算三笔账](https://laobaixingbanshi.com/zhaokao/nmgjt-110-jobs-1220.html)
-## 旅游酒店（650篇）
+## 旅游酒店（651篇）
+- [788元起住进宁海森林里：天明山温泉酒店含双早+双人温泉，房间里就能泡](https://laobaixingbanshi.com/wanle/ninghai-tianmingshan-hotspring-hotel-1221.html)
 - [海拉尔东山滑雪场3小时223元：市区边上的雪道，2小时和全天票怎么选](https://laobaixingbanshi.com/wanle/lvyou-dongshan-ski-1218.html)
 - [1622元走呼伦贝尔北线3天：9人团含2晚住宿，但室韦这段已经不去了](https://laobaixingbanshi.com/wanle/hulunbeier-3d2n-1622-1215.html)
 - [142元滑3小时还带雪具，扎兰屯金龙山这张票只认平日](https://laobaixingbanshi.com/wanle/zhalantun-jinlongshan-142-1214.html)
@@ -5555,7 +5557,8 @@
 - [失业保险金怎么领？2026最新条件和流程：被公司辞退能领多少，主动辞职能不能领，一次说清楚](https://laobaixingbanshi.com/shebao/%e5%a4%b1%e4%b8%9a%e4%bf%9d%e9%99%a9%e9%87%91%e6%80%8e%e4%b9%88%e9%a2%86%ef%bc%9f2026%e6%9c%80%e6%96%b0%e6%9d%a1%e4%bb%b6%e5%92%8c%e6%b5%81%e7%a8%8b%ef%bc%9a%e8%a2%ab%e5%85%ac%e5%8f%b8%e8%be%9e.html)
 - [医保个人账户家庭共济怎么绑定？2026最新流程：配偶父母子女共用，买药门诊一次讲清](https://laobaixingbanshi.com/shebao/%e5%8c%bb%e4%bf%9d%e4%b8%aa%e4%ba%ba%e8%b4%a6%e6%88%b7%e5%ae%b6%e5%ba%ad%e5%85%b1%e6%b5%8e%e6%80%8e%e4%b9%88%e7%bb%91%e5%ae%9a%ef%bc%9f2026%e6%9c%80%e6%96%b0%e6%b5%81%e7%a8%8b%ef%bc%9a%e9%85%8d.html)
 - [顾客说付过了，音箱没响：先别发货，按这三步查单再谈退款](https://laobaixingbanshi.com/shoukuan/chadan-sanbu-1119.html)
-## 社保医保（135篇）
+## 社保医保（136篇）
+- [工伤认定后别急着谈赔偿：呼伦贝尔劳动能力鉴定在民生大厦403，伤情稳定再申请](https://laobaixingbanshi.com/shebao/hailar-work-injury-labor-capacity-1221.html)
 - [工伤认定别等单位：30天和1年两条线，海拉尔这几个窗口电话先存好](https://laobaixingbanshi.com/shebao/shebao-gongshang-rending-1218.html)
 - [12月25日21点关闸：内蒙古灵活就业养老，交过钱的人反而要先去大厅](https://laobaixingbanshi.com/shebao/linghuo-yanglao-1225-1214.html)
 - [产检、住院、门诊手术三项不设起付线：呼伦贝尔生育险新政，灵活就业一年多交303.48元](https://laobaixingbanshi.com/shebao/hlbe-shengyu-baoxian-2026-1211.html)
