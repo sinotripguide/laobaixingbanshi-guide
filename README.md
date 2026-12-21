@@ -10,7 +10,8 @@
 
 
 
-## 招考就业（794篇）
+## 招考就业（795篇）
+- [228个技术岗只开到25日17点：内蒙古能源集团这次先卡专业目录，再卡学信网验证期](https://laobaixingbanshi.com/zhaokao/nmgny-228-tech-jobs-1222.html)
 - [鄂温克国牧只招1名畜牧兽医：12月22日17点截止，本科+执业兽医证+1年经验](https://laobaixingbanshi.com/zhaokao/ewenke-guomu-veterinarian-1221.html)
 - [只招1名总会计师：呼伦贝尔经开区城投12月18日开报，5年经验要合同和社保对得上](https://laobaixingbanshi.com/zhaokao/zhaokao-jingkai-zongkuaijishi-1218.html)
 - [额尔古纳1个公益岗，月补2430元：真正卡人的不是面试，是社区那张认定表](https://laobaixingbanshi.com/zhaokao/eerguna-gongyi-1-2430-1215.html)
@@ -1247,7 +1248,8 @@
 - [一年飞二十趟的人说句实话：同一张机票多比一家，能省出一顿火锅](https://laobaixingbanshi.com/wanle/%e4%b8%80%e5%b9%b4%e9%a3%9e%e4%ba%8c%e5%8d%81%e8%b6%9f%e7%9a%84%e4%ba%ba%e8%af%b4%e5%8f%a5%e5%ae%9e%e8%af%9d%ef%bc%9a%e5%90%8c%e4%b8%80%e5%bc%a0%e6%9c%ba%e7%a5%a8%e5%a4%9a%e6%af%94%e4%b8%80%e5%ae%b6.html)
 - [呼伦贝尔256个岗位报名到12月18日：本科38岁也能报，三类人白报](https://laobaixingbanshi.com/zhaokao/zhihui-hlbe-256-1123.html)
 - [110个国企岗，12月24日24点关网：海拉尔人报内蒙古交通集团前先算三笔账](https://laobaixingbanshi.com/zhaokao/nmgjt-110-jobs-1220.html)
-## 旅游酒店（651篇）
+## 旅游酒店（652篇）
+- [1598元腾冲4天3晚私家团：悦椿温泉+无购物，先问清“一价全含”这5项](https://laobaixingbanshi.com/wanle/tengchong-yuechun-private-tour-1222.html)
 - [788元起住进宁海森林里：天明山温泉酒店含双早+双人温泉，房间里就能泡](https://laobaixingbanshi.com/wanle/ninghai-tianmingshan-hotspring-hotel-1221.html)
 - [海拉尔东山滑雪场3小时223元：市区边上的雪道，2小时和全天票怎么选](https://laobaixingbanshi.com/wanle/lvyou-dongshan-ski-1218.html)
 - [1622元走呼伦贝尔北线3天：9人团含2晚住宿，但室韦这段已经不去了](https://laobaixingbanshi.com/wanle/hulunbeier-3d2n-1622-1215.html)
@@ -2408,7 +2410,8 @@
 - [木纤维不沾油洗碗布实测：温水一冲油就掉，不用洗洁精也能洗净，一块用多久？](https://laobaixingbanshi.com/wanle/%e6%9c%a8%e7%ba%a4%e7%bb%b4%e4%b8%8d%e6%b2%be%e6%b2%b9%e6%b4%97%e7%a2%97%e5%b8%83%e5%ae%9e%e6%b5%8b%ef%bc%9a%e6%b8%a9%e6%b0%b4%e4%b8%80%e5%86%b2%e6%b2%b9%e5%b0%b1%e6%8e%89%ef%bc%8c%e4%b8%8d%e7%94%a8.html)
 - [180元的雪乡2日游，车住门票都含了，另外三笔钱得自己掏](https://laobaixingbanshi.comhttps://laobaixingbanshi.com/wanle/xuexiang-2ri-180-yuan-han-yu-buhan.html)
 - [达古冰川296元的套票只省14元，11月26日索道还要停一天](https://laobaixingbanshi.com/wanle/dagu-glacier-296-1124.html)
-## 购物优惠（237篇）
+## 购物优惠（238篇）
+- [74.3元艾美特烘鞋器：3.4万+销量，50℃恒温烘一夜，宿舍和家里都能用](https://laobaixingbanshi.com/wanle/amait-hongxieqi-74-1222.html)
 - [140元的羊毛皮毛一体雪地靴，标价368：海拉尔过冬先看鞋底这三处](https://laobaixingbanshi.com/wanle/haowu-xuedixue-140-1219.html)
 - [90.8元一套的羊绒保暖内衣，标的是-10℃，别在呼伦贝尔当一件过冬](https://laobaixingbanshi.com/wanle/yangxin-yangrong-90-1215.html)
 - [105.9元的苏泊尔6.5L电火锅，一家五口涮一顿够不够：先把这4个尺寸量了](https://laobaixingbanshi.com/wanle/supor-dianhuoguo-6-5l-1208.html)
