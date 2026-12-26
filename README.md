@@ -10,7 +10,8 @@
 
 
 
-## 招考就业（796篇）
+## 招考就业（797篇）
+- [今天17点关网：包头医学院一附院69个控制数岗，护理36人里30个只给应届和择业期](https://laobaixingbanshi.com/zhaokao/baotou-medical-college-hospital-69-posts-2027.html)
 - [包头昆都仑区招208名教师：第二阶段12月25日9点开报，普通岗还能上车](https://laobaixingbanshi.com/zhaokao/baotou-kundulun-teacher-208-recruitment-2026.html)
 - [228个技术岗只开到25日17点：内蒙古能源集团这次先卡专业目录，再卡学信网验证期](https://laobaixingbanshi.com/zhaokao/nmgny-228-tech-jobs-1222.html)
 - [鄂温克国牧只招1名畜牧兽医：12月22日17点截止，本科+执业兽医证+1年经验](https://laobaixingbanshi.com/zhaokao/ewenke-guomu-veterinarian-1221.html)
@@ -4385,7 +4386,8 @@
 - [房屋租赁合同范本（个人租房通用，含押金、租金、维修、退租与防坑条款）Word下载](https://laobaixingbanshi.com/falv/%e6%88%bf%e5%b1%8b%e7%a7%9f%e8%b5%81%e5%90%88%e5%90%8c%e8%8c%83%e6%9c%ac%ef%bc%88%e4%b8%aa%e4%ba%ba%e7%a7%9f%e6%88%bf%e9%80%9a%e7%94%a8%ef%bc%8c%e5%90%ab%e6%8a%bc%e9%87%91%e3%80%81%e7%a7%9f%e9%87%91.html)
 - [个人借款合同范本（民间借贷标准版，含利息、还款、逾期违约金与担保条款）Word下载](https://laobaixingbanshi.com/falv/%e4%b8%aa%e4%ba%ba%e5%80%9f%e6%ac%be%e5%90%88%e5%90%8c%e8%8c%83%e6%9c%ac%ef%bc%88%e6%b0%91%e9%97%b4%e5%80%9f%e8%b4%b7%e6%a0%87%e5%87%86%e7%89%88%ef%bc%8c%e5%90%ab%e5%88%a9%e6%81%af%e3%80%81%e8%bf%98.html)
 - [供暖两个月了还能报停吗？海拉尔这道门在 8 月底就关了](https://laobaixingbanshi.com/wenku/gongre-tingre-cailiao-1121.html)
-## 法律合同（187篇）
+## 法律合同（188篇）
+- [二手车交了定金又反悔，钱能要回来吗？这份协议里6条先写死，过户少跑三趟](https://laobaixingbanshi.com/falv/used-car-deposit-six-clauses-hailar-2026.html)
 - [宠物寄养纠纷，九成输在这三句话没写进协议（附2026春节版协议）](https://laobaixingbanshi.com/falv/pet-boarding-agreement-2026-1223.html)
 - [海拉尔租房：合同不写清热费，60平米一冬1551.6元这笔钱谁掏最容易扯皮](https://laobaixingbanshi.com/falv/hailar-zufang-refei-1551-1212.html)
 - [转让费付完才被告知执照变更不了：店铺转让合同缺这5条，钱和店都可能落空](https://laobaixingbanshi.com/falv/dianpu-zhuanrang-1209.html)
@@ -4727,7 +4729,8 @@
 - [导游资格证《导游业务》100题（含答案与解析，2027备考刷题）Word下载](https://laobaixingbanshi.com/kaozheng/%e5%af%bc%e6%b8%b8%e8%b5%84%e6%a0%bc%e8%af%81%e3%80%8a%e5%af%bc%e6%b8%b8%e4%b8%9a%e5%8a%a1%e3%80%8b100%e9%a2%98%ef%bc%88%e5%90%ab%e7%ad%94%e6%a1%88%e4%b8%8e%e8%a7%a3%e6%9e%90%ef%bc%8c2027%e5%a4%87.html)
 - [工地停工工资没结，先打 0470-8117196：海拉尔欠薪维权四步，顺序反了容易白跑](https://laobaixingbanshi.com/falv/gongdi-qianxin-1122.html)
 - [滑雪票背面写“摔伤自负”，真摔了能算数吗？海拉尔雪季维权先做4步](https://laobaixingbanshi.com/falv/ski-injury-liability-hailar-1220.html)
-## 职业考证（206篇）
+## 职业考证（207篇）
+- [2027初级会计1月5日开报：160元、6个批次，最该先办的是1月26日前那道信息采集](https://laobaixingbanshi.com/kaozheng/2027-primary-accounting-registration-inner-mongolia.html)
 - [证书查不到，先别骂发证机构：12月起网查要实名登录，3月1日旧入口关掉](https://laobaixingbanshi.com/kaozheng/cert-online-check-realname-login-2026.html)
 - [陪老周去东山党政大楼递材料：中级证1500元，卡住他的是那张“证岗相适”承诺书](https://laobaixingbanshi.com/kaozheng/kaozheng-butie-hailar-1217.html)
 - [护士报名开到22日，海拉尔现场确认只给2天：4样材料少一样白跑](https://laobaixingbanshi.com/kaozheng/hushi-hailar-659-1213.html)
