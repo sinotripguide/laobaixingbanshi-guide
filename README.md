@@ -10,7 +10,8 @@
 
 
 
-## 招考就业（798篇）
+## 招考就业（799篇）
+- [1月4日出题、1月6日试讲：内蒙古商贸职业学院教师岗15分钟纯板书，两天怎么排](https://laobaixingbanshi.com/zhaokao/imvc-2027-interview-0106-pure-chalkboard.html)
 - [内蒙古公安2027特殊职位招33人：呼伦贝尔境内7个名额，牙克石网安2个、无人机2个，鄂伦春专科可报](https://laobaixingbanshi.com/zhaokao/inner-mongolia-police-2027-special-33-posts.html)
 - [今天17点关网：包头医学院一附院69个控制数岗，护理36人里30个只给应届和择业期](https://laobaixingbanshi.com/zhaokao/baotou-medical-college-hospital-69-posts-2027.html)
 - [包头昆都仑区招208名教师：第二阶段12月25日9点开报，普通岗还能上车](https://laobaixingbanshi.com/zhaokao/baotou-kundulun-teacher-208-recruitment-2026.html)
@@ -1251,7 +1252,8 @@
 - [一年飞二十趟的人说句实话：同一张机票多比一家，能省出一顿火锅](https://laobaixingbanshi.com/wanle/%e4%b8%80%e5%b9%b4%e9%a3%9e%e4%ba%8c%e5%8d%81%e8%b6%9f%e7%9a%84%e4%ba%ba%e8%af%b4%e5%8f%a5%e5%ae%9e%e8%af%9d%ef%bc%9a%e5%90%8c%e4%b8%80%e5%bc%a0%e6%9c%ba%e7%a5%a8%e5%a4%9a%e6%af%94%e4%b8%80%e5%ae%b6.html)
 - [呼伦贝尔256个岗位报名到12月18日：本科38岁也能报，三类人白报](https://laobaixingbanshi.com/zhaokao/zhihui-hlbe-256-1123.html)
 - [110个国企岗，12月24日24点关网：海拉尔人报内蒙古交通集团前先算三笔账](https://laobaixingbanshi.com/zhaokao/nmgjt-110-jobs-1220.html)
-## 旅游酒店（654篇）
+## 旅游酒店（655篇）
+- [查干湖冬捕一日游1388元两人：长春上门接送、含鱼宴、每人一副冰爪，出鱼多少得看天](https://laobaixingbanshi.com/wanle/chaganhu-winter-fishing-day-tour-1388-2026.html)
 - [乌兰布统2天1夜769元：1晚标间+2张驯鹿票+双人铜锅涮+双早，雪季住草原这笔账算给你看](https://laobaixingbanshi.com/wanle/wulanbutong-longmai-hotel-2days-769-2026.html)
 - [镜泊湖45元门票怎么用最值：冰瀑、雾凇、宁古塔演艺一天走完](https://laobaixingbanshi.com/wanle/jingpo-lake-45-ticket-winter-icefall-2026.html)
 - [1598元腾冲4天3晚私家团：悦椿温泉+无购物，先问清“一价全含”这5项](https://laobaixingbanshi.com/wanle/tengchong-yuechun-private-tour-1222.html)
