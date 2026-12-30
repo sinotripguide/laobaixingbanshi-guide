@@ -4736,7 +4736,8 @@
 - [工地停工工资没结，先打 0470-8117196：海拉尔欠薪维权四步，顺序反了容易白跑](https://laobaixingbanshi.com/falv/gongdi-qianxin-1122.html)
 - [滑雪票背面写“摔伤自负”，真摔了能算数吗？海拉尔雪季维权先做4步](https://laobaixingbanshi.com/falv/ski-injury-liability-hailar-1220.html)
 - [洗车卡、健身卡刚充完钱店就关门了，剩下的钱到底能不能要回来？](https://laobaixingbanshi.com/falv/prepaid-card-shop-closed-refund-2026.html)
-## 职业考证（207篇）
+## 职业考证（208篇）
+- [2027上半年教资笔试1月8日10点开报：每科70元，呼伦贝尔考区设在鄂温克旗新区](https://laobaixingbanshi.com/kaozheng/2027-teacher-cert-exam-hulunbuir-0108.html)
 - [2027初级会计1月5日开报：160元、6个批次，最该先办的是1月26日前那道信息采集](https://laobaixingbanshi.com/kaozheng/2027-primary-accounting-registration-inner-mongolia.html)
 - [证书查不到，先别骂发证机构：12月起网查要实名登录，3月1日旧入口关掉](https://laobaixingbanshi.com/kaozheng/cert-online-check-realname-login-2026.html)
 - [陪老周去东山党政大楼递材料：中级证1500元，卡住他的是那张“证岗相适”承诺书](https://laobaixingbanshi.com/kaozheng/kaozheng-butie-hailar-1217.html)
@@ -5119,7 +5120,8 @@
 - [个体工商户营业执照注销怎么办理？2026最新流程：先清税再销照，简易注销和普通注销区别说清楚](https://laobaixingbanshi.com/chuangye/%e4%b8%aa%e4%bd%93%e5%b7%a5%e5%95%86%e6%88%b7%e8%90%a5%e4%b8%9a%e6%89%a7%e7%85%a7%e6%b3%a8%e9%94%80%e6%80%8e%e4%b9%88%e5%8a%9e%e7%90%86%ef%bc%9f2026%e6%9c%80%e6%96%b0%e6%b5%81%e7%a8%8b%ef%bc%9a.html)
 - [小规模纳税人增值税怎么申报？2026最新流程：季报、零申报、免税额度一次说清楚](https://laobaixingbanshi.com/chuangye/%e5%b0%8f%e8%a7%84%e6%a8%a1%e7%ba%b3%e7%a8%8e%e4%ba%ba%e5%a2%9e%e5%80%bc%e7%a8%8e%e6%80%8e%e4%b9%88%e7%94%b3%e6%8a%a5%ef%bc%9f2026%e6%9c%80%e6%96%b0%e6%b5%81%e7%a8%8b%ef%bc%9a%e5%ad%a3%e6%8a%a5.html)
 - [2027卫生资格考试报名已关：缴费时间通知里有两个版本，海拉尔考生先按2月4日盯](https://laobaixingbanshi.com/kaozheng/health-exam-2027-hailar-1220.html)
-## 创业办事（155篇）
+## 创业办事（156篇）
+- [2026年度年报1月1日开报：个体户手机四步报完，这四栏填错照样进异常名录](https://laobaixingbanshi.com/chuangye/2026-annual-report-guide-individual-business.html)
 - [店盘下来别急着注销重办：个体户换老板能直接变更，四样材料、六个条件](https://laobaixingbanshi.com/chuangye/individual-business-operator-change-2026.html)
 - [30万、3年、贴息50%：海拉尔创业担保贷款，最先卡住的常是配偶那笔消费贷](https://laobaixingbanshi.com/chuangye/chuangye-danbao-daikuan-1217.html)
 - [注册资本写了100万，2027年6月30日前得说清楚：这笔钱不是写在纸上就算](https://laobaixingbanshi.com/chuangye/zhuce-ziben-5nian-1210.html)
@@ -5419,7 +5421,8 @@
 
 
 - [2026年办收款码POS机怕售后跑路？费率被调押金不退怎么维权，正规本地办理指南](https://laobaixingbanshi.com/shoukuan/2026%e5%b9%b4%e5%8a%9e%e6%94%b6%e6%ac%be%e7%a0%81pos%e6%9c%ba%e6%80%95%e5%94%ae%e5%90%8e%e8%b7%91%e8%b7%af%ef%bc%9f%e8%b4%b9%e7%8e%87%e8%a2%ab%e8%b0%83%e6%8a%bc%e9%87%91%e4%b8%8d%e9%80%80%e6%80%8e.html)
-## 商户收款（83篇）
+## 商户收款（84篇）
+- [一张收款码两个人用，我见过最贵的一次交接班差账](https://laobaixingbanshi.com/shoukuan/payment-code-shift-handover-reconciliation.html)
 - [收款码被要求补门头照，别随手拍一张就传：巡检要的三张照片，拍错就得重来](https://laobaixingbanshi.com/shoukuan/merchant-inspection-three-photos-2026.html)
 - [1万元刷卡，借记卡35元、贷记卡45元、扫码38元：这三笔钱分别进了谁的口袋](https://laobaixingbanshi.com/shoukuan/shuaka-feilv-yijiyima-1217.html)
 - [店盘下来了，收款码却过不了户：账户实名跟着执照走，只能注销重开](https://laobaixingbanshi.com/shoukuan/shoukuanma-guohu-1210.html)
