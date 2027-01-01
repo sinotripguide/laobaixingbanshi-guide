@@ -2419,7 +2419,7 @@
 - [木纤维不沾油洗碗布实测：温水一冲油就掉，不用洗洁精也能洗净，一块用多久？](https://laobaixingbanshi.com/wanle/%e6%9c%a8%e7%ba%a4%e7%bb%b4%e4%b8%8d%e6%b2%be%e6%b2%b9%e6%b4%97%e7%a2%97%e5%b8%83%e5%ae%9e%e6%b5%8b%ef%bc%9a%e6%b8%a9%e6%b0%b4%e4%b8%80%e5%86%b2%e6%b2%b9%e5%b0%b1%e6%8e%89%ef%bc%8c%e4%b8%8d%e7%94%a8.html)
 - [180元的雪乡2日游，车住门票都含了，另外三笔钱得自己掏](https://laobaixingbanshi.comhttps://laobaixingbanshi.com/wanle/xuexiang-2ri-180-yuan-han-yu-buhan.html)
 - [达古冰川296元的套票只省14元，11月26日索道还要停一天](https://laobaixingbanshi.com/wanle/dagu-glacier-296-1124.html)
-## 购物优惠（239篇）
+## 购物优惠（240篇）
 - [79元买只Zippo保温杯，已拼9287件：零下二十度带出门，我盯的是这三处](https://laobaixingbanshi.com/wanle/zippo-thermos-79-yuan-pdd-2026.html)
 - [74.3元艾美特烘鞋器：3.4万+销量，50℃恒温烘一夜，宿舍和家里都能用](https://laobaixingbanshi.com/wanle/amait-hongxieqi-74-1222.html)
 - [140元的羊毛皮毛一体雪地靴，标价368：海拉尔过冬先看鞋底这三处](https://laobaixingbanshi.com/wanle/haowu-xuedixue-140-1219.html)
@@ -2840,7 +2840,9 @@
 - [25.9元三利10A抗菌浴巾到底值不值？宿舍党实测，吸水速干还不掉毛](https://laobaixingbanshi.com/?p=6773)
 - [51.3元里兜小黑核混合猫砂到底好不好用？两只猫铲屎一个月，除臭结团实测](https://laobaixingbanshi.com/?p=6774)
 - [5块1的网红棉拖鞋到底能不能穿？16万人买过，上脚一周说说真实感受](https://laobaixingbanshi.com/?p=6775)
-## 本地生活·美团（234篇）
+- [只标了175码的240g：348元这件过膝羽绒服，买小码前得先问一句](https://laobaixingbanshi.com/wanle/xuezhongfei-240g-over-knee-puffer-348-pdd.html)
+
+## 本地生活·美团（235篇）
 - [门店25元，券后14.9：瑞幸这杯99%黑巧美式，1103个城市都能下单抵扣](https://laobaixingbanshi.com/wanle/luckin-dark-chocolate-americano-149-meituan-2026.html)
 - [629元住延庆冬奥村还带两张雪票，原价1099，但券只到12月31日](https://laobaixingbanshi.com/wanle/yanqing-olympic-village-ski-629-1223.html)
 - [12.5元的中杯初雪苹果糖，海拉尔伊仕丹5楼能核销吗？先看这4条](https://laobaixingbanshi.com/wanle/meituan-chabaidao-12-5-1219.html)
@@ -3249,7 +3251,9 @@
 - [160元的亲子票包1大1小加海狮表演，比门市省一半，先问清孩子身高](https://laobaixingbanshi.com/wanle/taipingyang-haidi-shijie-qinzi-160.html)
 - [崇礼开板了，818元在太子城住两晚不含雪票，这单该不该抢](https://laobaixingbanshi.com/wanle/chongli-even-818-1125.html)
 - [蜜雪冰城 9.9 元云顶芝士抹茶外卖券：省 1.9 元划不划算，我把配送费算进去了](https://laobaixingbanshi.com/wanle/mixue-yunding-matcha-coupon-999-2026.html)
-## 知识文库（593篇）
+- [699元住八达岭皇冠假日含双人汤泉：这张券只到2月13日，春节用不上](https://laobaixingbanshi.com/wanle/crowne-plaza-badaling-699-meituan.html)
+
+## 知识文库（594篇）
 - [内蒙古失业金12月起涨到2375元：缴1年只领2个月，海拉尔窗口在东山党政大楼](https://laobaixingbanshi.com/wenku/inner-mongolia-unemployment-benefit-2375-2026.html)
 - [我劝你先别急着跟供热公司吵：室温不到18℃，先做这三步再谈退费](https://laobaixingbanshi.com/wenku/room-temp-18c-refund-steps-1223.html)
 - [养老金资格认证不是年底一次：内蒙古改成6个月一轮，超期次月停发](https://laobaixingbanshi.com/wenku/wenku-yanglao-renzheng-6geyue-1219.html)
@@ -4394,6 +4398,8 @@
 - [个人借款合同范本（民间借贷标准版，含利息、还款、逾期违约金与担保条款）Word下载](https://laobaixingbanshi.com/falv/%e4%b8%aa%e4%ba%ba%e5%80%9f%e6%ac%be%e5%90%88%e5%90%8c%e8%8c%83%e6%9c%ac%ef%bc%88%e6%b0%91%e9%97%b4%e5%80%9f%e8%b4%b7%e6%a0%87%e5%87%86%e7%89%88%ef%bc%8c%e5%90%ab%e5%88%a9%e6%81%af%e3%80%81%e8%bf%98.html)
 - [供暖两个月了还能报停吗？海拉尔这道门在 8 月底就关了](https://laobaixingbanshi.com/wenku/gongre-tingre-cailiao-1121.html)
 - [驾照到期换证，别卡在体检那一步：呼伦贝尔三关怎么过，逾期多久要重考](https://laobaixingbanshi.com/wenku/driving-license-renewal-hulunbuir-3-steps-2026.html)
+- [2009年出生的男孩今年要登记：海拉尔两个街道武装部的窗口说法与材料清单](https://laobaixingbanshi.com/wenku/bingyi-dengji-2027-hailar-guide.html)
+
 ## 法律合同（189篇）
 - [二手车交了定金又反悔，钱能要回来吗？这份协议里6条先写死，过户少跑三趟](https://laobaixingbanshi.com/falv/used-car-deposit-six-clauses-hailar-2026.html)
 - [宠物寄养纠纷，九成输在这三句话没写进协议（附2026春节版协议）](https://laobaixingbanshi.com/falv/pet-boarding-agreement-2026-1223.html)
